@@ -1,0 +1,52 @@
+.hero-back {
+    width: 100%;
+    height: 100%;
+    background: url(https://i.postimg.cc/rpsPbWbs/inshort.png) no-repeat 50% 10%;
+    background-size: cover;
+    position: relative;
+}
+.contacthero-back {
+    width: 100%;
+    height: 100%;
+    background: url(contactbg1.png) no-repeat 50% 10%;
+    background-size: cover;
+    position: relative;
+}
+.h-back {
+    width: 100%;
+    height: 100%;
+    background: url(contactbg.png) no-repeat 50% 10%;
+    background-size: cover;
+    position: relative;
+}
+.abthero-back {
+    width: 100%;
+    height: 100%;
+    background: url(aboutbg1.png) no-repeat 20% 10%;
+    background-size: cover;
+    position: relative;
+}
+.abth-back {
+    width: 100%;
+    height: 100%;
+    background: url(aobutbg.png) no-repeat 50% 10%;
+    background-size: cover;
+    position: relative;
+}
+.bgimg {
+    background: url(https://static.vecteezy.com/system/resources/previews/027/645/282/large_2x/scary-halloween-background-halloween-horror-ultra-hd-generative-ai-free-photo.jpg);
+    background-size: cover;
+    position: relative;
+}
+.cntbgimg {
+    background: url(https://d.rapidcdn.app/snapinsta?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJ1cmwiOiJodHRwczovL3Njb250ZW50LmNkbmluc3RhZ3JhbS5jb20vdi90NTEuMjkzNTAtMTUvMTM5NTg0MTY2XzEyOTgxODk3NjA1NTU5OTBfNTYzODE1OTY1ODg2NjkxNjA2MV9uLmpwZz9zdHA9ZHN0LWpwZ19lMzVfczY0MHg2NDBfc2gwLjA4X3R0NiZlZmc9ZXlKMlpXNWpiMlJsWDNSaFp5STZJbWx0WVdkbFgzVnliR2RsYmk0eE5EUXdlREV3T0RBdWMyUnlMbVl5T1RNMU1DNWtaV1poZFd4MFgybHRZV2RsSW4wJl9uY19odD1zY29udGVudC5jZG5pbnN0YWdyYW0uY29tJl9uY19jYXQ9MTA2Jl9uY19vaGM9NzFBanM0S1BSUUFRN2tOdmdGMjVYUEImX25jX2dpZD04YWJlMTVmODlhZjk0NDE3YTZkZDQ5NmI2NTZiZDczNCZlZG09QVBzMTdDVUJBQUFBJmNjYj03LTUmb2g9MDBfQVlBVUZDNjB1bXNDVktHRjN1VE10ZnVtZklFS2hxeTN5bXdaY25zbzZlbEE4dyZvZT02NzU3MDRGNSZfbmNfc2lkPTEwZDEzYiIsImZpbGVuYW1lIjoiU25hcGluc3RhLmFwcF90aHVtYl8xMzk1ODQxNjZfMTI5ODE4OTc2MDU1NTk5MF81NjM4MTU5NjU4ODY2OTE2MDYxX24uanBnIn0.-1buwpBpIlU2tIZcBCqQZncv2Emwp2dc3IiVBC2Azvk);
+    background-size: cover;
+    position: relative;
+}
+.abtbgimg {
+    width: 100%;
+    height: 100%;
+    background: url() no-repeat 80% 10%;
+    background-size: cover;
+    position: relative;
+}
